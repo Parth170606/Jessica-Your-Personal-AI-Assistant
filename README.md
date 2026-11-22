@@ -1,7 +1,9 @@
-# Jessica — Your Personal AI Assistant
+<h1 align="center">Jessica</h1>
 
 <p align="center">
-  <strong>A personal AI assistant designed to understand, remember, and assist you.</strong>
+  <strong>Your Personal AI Assistant</strong>
+  <br/>
+  <em>A personal AI assistant designed to understand, remember, and assist you.</em>
   <br/>
   Built with Python and powered by locally running LLMs.
 </p>
@@ -13,37 +15,57 @@
   <img src="https://img.shields.io/badge/Status-Under%20Development-orange" alt="Development"/>
 </p>
 
+<p align="center">
+  <a href="#about-jessica">About</a> •
+  <a href="#current-features">Features</a> •
+  <a href="#technology-stack">Tech Stack</a> •
+  <a href="#project-architecture">Architecture</a> •
+  <a href="#getting-started">Getting Started</a> •
+  <a href="#memory-system">Memory System</a> •
+  <a href="#development-roadmap">Roadmap</a> •
+  <a href="#privacy">Privacy</a> •
+  <a href="#contributing">Contributing</a>
+</p>
+
 ---
 
 ## About Jessica
 
 Jessica is a personal AI assistant project focused on creating a more personalized and context-aware AI experience.
 
-Unlike a basic chatbot that starts every conversation from scratch, Jessica is being developed with a persistent memory system that allows her to remember personal information, retrieve stored facts, and update outdated information across conversations.
+Unlike a basic chatbot that starts every conversation from scratch, Jessica is being developed with a **persistent memory system** that allows her to remember personal information, retrieve stored facts, and update outdated information across conversations.
 
 The goal is to gradually evolve Jessica into an intelligent personal assistant that understands your preferences, remembers important details, and becomes more useful over time.
 
+---
+
 ## Current Features
 
-- **AI Conversations:** Interact with Jessica through a conversational command-line interface.
-- **Persistent Personal Memory:** Store personal facts and preferences in local JSON storage.
-- **Memory Retrieval:** Ask Jessica what she remembers about you.
-- **Memory Updates:** Replace outdated information when personal facts change.
-- **Memory Consolidation:** Avoid retaining multiple conflicting versions of the same personal fact.
-- **Memory Deletion:** Remove specific stored personal information.
-- **Conversation History:** Maintain conversation context between interactions.
-- **Local LLM Integration:** Generate responses using Qwen3 through Ollama.
+| Feature | Description |
+|---|---|
+| 💬 **AI Conversations** | Interact with Jessica through a conversational command-line interface. |
+| 🧠 **Persistent Personal Memory** | Store personal facts and preferences in local JSON storage. |
+| 🔍 **Memory Retrieval** | Ask Jessica what she remembers about you. |
+| ✏️ **Memory Updates** | Replace outdated information when personal facts change. |
+| 🧹 **Memory Consolidation** | Avoid retaining multiple conflicting versions of the same personal fact. |
+| 🗑️ **Memory Deletion** | Remove specific stored personal information. |
+| 🕘 **Conversation History** | Maintain conversation context between interactions. |
+| 🖥️ **Local LLM Integration** | Generate responses using Qwen3 through Ollama. |
+
+---
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Core application logic |
-| Qwen3 1.7B | Language model |
-| Ollama | Local LLM execution |
-| Requests | Communication with Ollama API |
-| JSON | Persistent memory and conversation storage |
-| Git & GitHub | Version control |
+| **Python** | Core application logic |
+| **Qwen3 1.7B** | Language model |
+| **Ollama** | Local LLM execution |
+| **Requests** | Communication with Ollama API |
+| **JSON** | Persistent memory and conversation storage |
+| **Git & GitHub** | Version control |
+
+---
 
 ## Project Architecture
 
@@ -79,6 +101,8 @@ Personal-AI-Assistant/
 | `services/llm_service.py` | Communication with the locally hosted LLM |
 | `data/personal_memory.json` | Stores persistent personal memories |
 | `data/conversation_history.json` | Stores conversation history |
+
+---
 
 ## Getting Started
 
@@ -121,9 +145,7 @@ pip install requests
 
 ### 5. Download the Language Model
 
-Make sure Ollama is installed and running.
-
-Pull the Qwen3 model:
+Make sure Ollama is installed and running, then pull the Qwen3 model:
 
 ```bash
 ollama pull qwen3:1.7b
@@ -151,13 +173,13 @@ Type 'reset' to clear conversation memory.
 You:
 ```
 
+---
+
 ## Memory System
 
-One of Jessica's central components is her persistent personal memory system.
+One of Jessica's central components is her persistent personal memory system. It is designed to support three important operations:
 
-It is designed to support three important operations:
-
-**1. Remember**
+### 1. Remember
 
 ```text
 You: My favorite programming language is Python.
@@ -165,7 +187,7 @@ You: My favorite programming language is Python.
 Jessica: Great to hear that!
 ```
 
-**2. Retrieve**
+### 2. Retrieve
 
 ```text
 You: What do you remember about me?
@@ -174,7 +196,7 @@ Jessica: Here's what I remember about you:
 1. My favorite programming language is Python.
 ```
 
-**3. Update**
+### 3. Update
 
 ```text
 You: My favorite programming language is Java now.
@@ -183,6 +205,8 @@ Jessica: [Updates the existing memory]
 ```
 
 Jessica stores these memories locally so they remain available after restarting the application.
+
+---
 
 ## Development Roadmap
 
@@ -202,23 +226,30 @@ Jessica is an evolving project. Planned improvements include:
 - [ ] Tool integration and task automation
 - [ ] Personalized assistant workflows
 
-*The roadmap will evolve as development progresses.*
+> *The roadmap will evolve as development progresses.*
+
+---
 
 ## Privacy
 
-Jessica is being developed with a local-first approach.
+Jessica is being developed with a **local-first** approach.
 
 - Personal memories are stored in local JSON files.
 - The language model runs through Ollama on the local machine.
 - The application communicates with the local Ollama API.
 
-**Note:** Local model execution does not automatically guarantee complete privacy. Review the application configuration and any future external integrations before storing sensitive information.
+> [!NOTE]
+> Local model execution does not automatically guarantee complete privacy. Review the application configuration and any future external integrations before storing sensitive information.
+
+---
 
 ## Contributing
 
 Jessica is currently a personal development project, but suggestions and ideas are welcome.
 
 If you have an idea that could make Jessica more intelligent, useful, or personalized, feel free to open an issue or submit a pull request.
+
+---
 
 ## Developer
 
