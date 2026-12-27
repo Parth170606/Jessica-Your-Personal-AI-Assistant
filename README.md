@@ -264,3 +264,6 @@ If you have an idea that could make Jessica more intelligent, useful, or persona
   <br/>
   <em>Built with curiosity, Python, and a vision for personalized AI.</em>
 </p>
+
+Currently in development
+
