@@ -1,7 +1,7 @@
-<h1 align="center">Jessica</h1>(In Development)
+<h1 align="center">Jessica</h1>
 
 <p align="center">
-  <strong>Your Personal AI Assistant</strong>
+  <strong>Your Personal AI Assistant (In Development)</strong>
   <br/>
   <em>A personal AI assistant designed to understand, remember, and assist you.</em>
   <br/>
